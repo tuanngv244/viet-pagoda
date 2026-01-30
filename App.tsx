@@ -1,4 +1,4 @@
-import React, { Suspense, useState, useEffect } from 'react';
+import { Suspense } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { Loader } from '@react-three/drei';
 import { EffectComposer, Noise, Vignette, Bloom } from '@react-three/postprocessing';
@@ -7,8 +7,6 @@ import { UI } from './components/UI';
 import { AudioPlayer } from './components/AudioPlayer';
 
 const App = () => {
-  const [started, setStarted] = useState(false);
-
   return (
     <>
       <div className="relative w-full h-screen bg-[#100c08]">

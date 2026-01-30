@@ -1,4 +1,3 @@
-import React from 'react';
 import { Box, Cylinder, useTexture, Plane } from '@react-three/drei';
 import * as THREE from 'three';
 

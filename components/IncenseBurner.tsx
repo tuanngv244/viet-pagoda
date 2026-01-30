@@ -1,4 +1,3 @@
-import React from 'react';
 import { Cylinder, Torus } from '@react-three/drei';
 import { useStore } from '../store';
 import { IncenseState } from '../types';
